@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Početna</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="tptpstil.css" media="screen">
+    <script src="tptpobrazac.js"></script>
+</head>
+<body>
+    <header>
+        <div id="social">
+            <a target="_blank" href="https://www.facebook.com" class="fa fa-facebook"></a>
+            <a target="_blank" href="https://www.google.com" class="fa fa-google"></a>
+            <a target="_blank" href="https://www.youtube.com/watch?v=MWj9oiK8LQY" class="fa fa-youtube"></a>
+        </div>
+        <img src="banner1.png" width="100%">
+    </header>
+    <nav>
+        <ul>
+            <li><a class="active" href="start.html">
+                <img src="pocetna.png"><br>
+                <p>Početna</p>
+            </a></li>
+            <li><a href="proizvodi.html">
+                <img src="ponuda.png"><br>
+                <p>Ponuda</p>
+            </a></li>
+            <li><a href="kontakt.html">
+                <img src="kontakt.png"><br>
+                <p>Kontakt</p>
+            </a></li>
+        </ul>
+    </nav>
+    <div class="zaslon">
+        <div style="border-bottom: #1E70AB 8px solid;" id="lijeva">
+            <h2>Autori projekta</h2>
+            <div class="circle-container">
+                <div class="circle">
+                    <a href="https://www.linkedin.com/in/sanela-hasanović-8a6011276" target="_blank" ><div class="circle">
+                        <img src="sanela.jpg">
+                      </div>
+                </div>
+                <p>Sanela Hasanović</p></a>
+                <div class="circle">
+                    <a href="https://www.linkedin.com/in/irmel-haskić-51a725277" target="_blank" ><div class="circle">
+                        <img src="irmel.jpg">
+                      </div>
+                </div>
+                <p>Irmel Haskić</p></a>
+                <div class="circle">
+                    <a href="https://www.linkedin.com/in/ajdin-herčinović-b5351a276/" target="_blank" ><div class="circle">
+                    <img src="ajdin.jpg">
+                    </div>
+                </div>
+                <p>Ajdin Herčinović</p></a>
+                <div class="circle">
+                    <a href="https://www.linkedin.com/in/alejna-hodzic" target="_blank" ><div class="circle">
+                        <img src="alejna.jpg">
+                      </div>
+                </div>
+                <p>Alejna Hodžić</p></a>
+              </div>
+        </div>
+
+    <div class="csekcija">
+       <div class="topcontainer">
+        <div id="forma">
+            <form id="contact-form">
+              <h2>Kontaktirajte nas</h2>
+              <label for="ime">Ime:</label>
+              <input type="text" class="ime" required pattern="[A-Za-z]+" />
+          
+              <label for="prezime">Prezime:</label>
+              <input type="text" class="prezime" required pattern="[A-Za-z]+" />
+          
+              <label for="telefon">Telefon:</label>
+              <input type="tel" class="telefon" required pattern="[0-9]+" />
+          
+              <label for="email">E-mail:</label>
+              <input type="email" class="email" required />
+          
+              <label for="poruka">Poruka:</label>
+              <textarea class="poruka" required></textarea>
+          
+              <button class="button" type="submit">Pošalji</button>
+              <div class="status">
+                <p id="greska" style="color: red; display: none;">Niste ispravno popunili sva polja.</p>
+                <p id="uspjelo" style="color: green; display: none;">Uspješno ste poslali poruku!</p> 
+              </div>
+            </form>
+          </div>
+          <div class="social2">
+            <a target="_blank" href="https://www.facebook.com" class="fa fa-facebook"></a>
+            <a target="_blank" href="https://www.google.com" class="fa fa-google"></a>
+            <a target="_blank" href="https://www.youtube.com/watch?v=MWj9oiK8LQY" class="fa fa-youtube"></a>
+        </div>
+        <aside>
+        <div id="kupon">
+            <h2>Aktivni Kuponi</h2>
+            <img src="kupon1.jpg" alt="kupon">
+        </div>
+
+        <div id="kategorije">
+            <h2>Nove Kategorije</h2>
+            <div class="red">
+                <a href="proizvodi.html#br7">
+                <div class="kol">
+                    <img src="pprostor.jpeg">
+                    <p>Poslovni prostori</p>
+                </div></a>
+                <a href="proizvodi.html#br4">
+                <div class="kol">
+                    <img src="tropic.jpg">
+                    <p>Vile</p>
+                </div></a>
+                <a href="proizvodi.html#br6">
+                <div class="kol">
+                    <img src="vikendica.jpeg">
+                    <p>Vikendice</p>
+                </div></a>
+            </div>
+        </div>
+    </aside>
+    </div>
+        <div class="container">
+            
+            <div class="novosti">
+                <img src="translator.jpeg">
+                <h5>Prevoditelj stranih jezika</h5>
+                <p>Prilikom svih budućih poslovanja, naši klijenti imaju pravo na prevoditelja čije troškove usluge u potpunosti
+                    snosimo mi.
+                </p>
+            </div>
+
+            <div class="novosti">
+                <img src="dogovor.jpg">
+                <h5>Kraj prve faze dogovora</h5>
+                <p>Uskoro u našoj ponudi, predprodaja stanova u saradnji sa firmom "Integral inžinjering".</p>
+            </div>
+
+            <div class="novosti">
+                <img src="banka.jpg">
+                <h5>Saradnja sa UniCredit Bank</h5>
+                <p>UniCredit banka vam nudi kredit sa nižom kamatnom stopom
+                    i bržu realizaciju cijelog procesa.
+                </p>
+            </div>
+
+        </div>
+        </div>
+        <div style="border-bottom: #1E70AB 8px solid;" id="desna">
+            <h2>Partneri</h2>
+            <div class="partner">
+                <a target="_blank" href="https://www.unicredit.ba"><img src="unicredit.png"></a>
+            </div>
+            <p class="d" style="text-align: center;">Najpovoljniji stambeni krediti!</p>
+            
+            <div class="partner">
+                <a target="_blank" href="https://www.nekretnine.ba"><img src="nekretnineba.png"></a>
+            </div>
+            <p class="d" style="text-align: center;">Partneri za razmjenu informacija, radi boljeg iskustva nasih korisnika!</p>
+            <div class="partner">
+                <a target="_blank" href="https://olx.ba"><img src="olx.png"></a>
+            </div>
+            <p class="d" style="text-align: center;">Glavni sponzor projekta!</p>
+            <iframe width="1280" height="720" src="https://www.youtube.com/embed/9Z7_Ls16Tzw" title="Zašto Vam trebaju agenti za nekretnine" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            <p class="d" style="text-align: center;">Video prilog o nama</p>
+        </div>
+    </div>
+
+    
+    <hr style="width: 100%; margin: 0px; padding: 0px; height: 10px; background-color: #1E70AB;"/>
+    <footer>
+        <p>Dizajnirali: Sanela Hasanović, Irmel Haskić, Ajdin Herčinović, Alejna Hodžić <br> © 2023</p>
+      </footer>
+</body>
+
+</html>

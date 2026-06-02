@@ -1,0 +1,2667 @@
+
+* {
+  font-family: 'Montserrat', sans-serif;
+  scroll-behavior: smooth;
+}
+
+#social
+{
+  top: 0;
+  right: 0;
+  position: absolute;
+  display: flex;
+  float: right;
+  margin: 0px;
+}
+
+.social2{
+    display: none;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    flex-direction: row;
+}
+
+.fa {
+  margin: 10px 10px;
+  padding: 10px;
+  font-size: 30px;
+  width: 30px;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 100%;
+  }
+  
+  .fa:hover {
+    opacity: 0.7;
+  }
+  
+  .fa-facebook {
+    background: #3B5998;
+    color: white;
+  }
+  
+  .fa-instagram {
+    background: #f40083;
+    color: white;
+  }
+  
+  .fa-google {
+    background: #dd4b39;
+    color: white;
+  }
+  
+  .fa-twitter {
+    background: #55ACEE;
+    color: white;
+  }
+  
+  .fa-youtube {
+    background: #bb0000;
+    color: white;
+  }
+
+header
+{
+    position: relative;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    border-bottom: #1E70AB 10px solid;
+}
+
+.logo-container {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.logo-container img {
+    max-height: 100%; 
+    max-width: 100%; 
+    display: block;
+    width: 100%;
+  }
+/* navigacija */
+nav {
+  margin: 0px;
+  text-align: center; 
+  }
+  
+  nav ul {
+    display: inline-block;
+    padding: 0;
+    margin:0px;
+    list-style: none;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: normal;
+  }
+  
+  nav ul li {
+    margin: 0px 50px;
+    display: inline-block;
+  }
+  
+  nav ul li a {
+    display: block;
+    padding: 10px 100px;
+    text-decoration: none;
+    font-weight: 1000;
+    color: #303A42; 
+  }
+nav ul li p{
+  margin: 0px;
+  font-size: 16px;
+  font-weight: bold;
+  transition: font-size 0.3s ease;
+}
+
+.active 
+{
+    color: #1E70AB ;
+    filter: brightness(100%);
+}
+nav a{
+  filter: brightness(0%);
+  transition: filter 0.1s ease;
+}
+
+nav a:hover{
+    color: #1E70AB ;
+    filter: brightness(100%);
+}
+  
+nav img{
+  height: 40px;
+}
+
+.zaslon
+{   
+  display: flex;
+  justify-content: space-between;
+  background-image: url(pozadina.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: auto;
+  width: 100%;
+  margin: 0px;
+  padding: 0px;
+}
+
+
+
+
+/* Lijeva sekcija */
+
+#lijeva {
+  width: 15%;
+  height: auto;
+  background-color: rgba(255, 255, 255, 0.5);
+  margin: 50px 30px;
+}
+
+#lijeva h2, #desna h2{
+  text-align: center;
+  color: white;
+  background-color: #1E70AB;
+  margin: 0px;
+  padding: 10px 0px;
+}
+.circle-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0px 0px;
+}
+
+.circle-container a{
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  text-decoration: none;
+}
+
+.circle-container a:hover{
+  opacity: 0.7;
+}
+
+
+#lijeva p, #desna p{
+  font-weight: 800;
+  margin: 10px 0px;
+  padding: 5px 5px;
+  color: #303A42;
+}
+
+.circle {
+  box-shadow: 5px 5px 2px rgba(0, 0, 0, 0.3);
+  margin: 25px 0px;
+  width:50%;
+  transition: width 0.3s ease;
+  border-radius: 50%;
+  overflow: hidden;
+  text-align: center;
+}
+
+.circle:hover{
+  width: 60%;
+}
+
+.circle img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 50%;
+}
+
+ p{
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+/* Desna sekcija */
+#desna {
+  width: 20%;
+  height: auto;
+  background-color: rgba(255, 255, 255, 0.5);
+  margin: 50px 30px;
+}
+
+#desna iframe{
+  width: 80%;
+  height: 100%;
+  height: auto;
+  margin: 20px auto;
+  border-radius: 8px;
+  display: block;
+}
+
+.partner{
+  margin: 70px 0px;
+}
+
+.partner a:hover{
+  opacity: 0.8;
+}
+
+.partner img{
+  width: 70%;
+  transition: width 0.3s ease;
+  height: 100%;
+  height: auto;
+  margin: 20px auto;
+  border-radius: 8px;
+  display: block;
+}
+.partner img:hover{
+  width: 80%;
+}
+
+.d{
+  margin: 10px 0px 0px 0px !important;
+}
+
+footer{
+  margin-top: 0px;
+  background-color: #333333;
+  text-align: center;
+  color: white;
+  font-size: 20px;
+  padding: 40px 0px;
+  font-weight: bold;
+}
+
+/* Centralna sekcija */
+.csekcija {
+  display: flex;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  width:65%;
+  background-color: rgba(255, 255, 255, 0.5);
+  margin: 50px 0px;
+}
+
+/* Forma */
+#forma{
+  border-radius: 10px;
+  background-color: white;
+  width: 35%;
+  margin: 10px 20px;
+  display: flex;
+  justify-content: center;
+  font-size: 15px;
+  font-weight: bold;
+  text-transform: uppercase;
+  box-shadow: 5px 10px 6px rgba(0, 0, 0, 0.3);
+  transition: box-shadow 0.3s ease;
+}
+
+#forma:hover{
+  box-shadow: 5px 10px 6px rgba(30, 112, 171, 0.6);
+}
+
+#forma form{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 0px 50px;
+}
+
+.poruka{
+  resize: none;
+  width: 98%;
+  height: 80px;
+}
+
+.button{
+  background-color: #1E70AB;
+  font-weight: bold;
+  color: white;
+  padding: 10px 0px;
+  margin: 10px 0px;
+  font-size: 17px;
+  text-transform: uppercase;
+}
+
+.button:hover{
+  background-color: #5793be;
+}
+
+form h2{
+  text-align: center;
+  margin:  10px;
+  padding: 0px;
+  font-size: 22px;
+  border-bottom: #1E70AB 2px solid;
+}
+
+input{
+  margin: 0px 0px;
+  font-size: 20px;
+}
+
+label{
+  font-size: 17px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+.ispis{
+  font-size: 14px;
+  text-align: center;
+}
+.status{
+  height: 5vh;
+}
+#greska{
+  display: none;
+  justify-content: center;
+  font-size: 9px;
+}
+
+#uspjelo{
+  display: none;
+  justify-content: center;
+  font-size: 10px;
+}
+
+/* Aside */
+aside{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+aside img{
+  border: #1E70AB 2px solid;
+  border-radius: 7px;
+}
+
+#kupon{
+  border-radius: 7px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  margin: 2% 0%;
+  padding: 0px 0px;
+  width: 90%;
+  box-shadow: 5px 10px 6px rgba(0, 0, 0, 0.3);
+}
+
+#kupon img{
+  display: block;
+  width: 70%;
+  transition: width 0.3s ease ,box-shadow 0.3s ease;
+  margin-bottom: 5%;
+}
+
+#kupon img:hover{
+  width: 75%;
+  box-shadow: 5px 10px 6px rgba(0, 0, 0, 0.3);
+}
+aside h2{
+  font-size: 20px;
+  padding: 0px 20px;
+  text-align: center;
+  margin: 10px 10px;
+  text-transform: uppercase;
+  border-bottom: #1E70AB 2px solid;
+}
+
+#kategorije{
+  width: 90%;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 2% 0%;
+  text-transform: uppercase;
+  font-weight: bold;
+  border-radius: 7px;
+  box-shadow: 5px 10px 6px rgba(0, 0, 0, 0.3);
+}
+
+
+.red{
+  display: inline-block;
+}
+
+.kol{
+  float: left;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.kol:hover{
+  opacity: 0.8;
+  cursor: pointer;
+}
+
+.kol img{
+  height: 12vh;
+  transition: height 0.3s ease;
+}
+
+.kol img:hover{
+  height: 13vh;
+}
+
+#kategorije a{
+  width: 100%;
+  color: black;
+  text-decoration: none;
+}
+.topcontainer{
+  width: 100%;
+  display: flex;
+}
+.container{
+  margin: 4% 0%;
+  display: flex;
+  width: 100%;
+  flex-direction: row;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.novosti{
+  border: black 1px solid;
+  background-color: #1E70AB;
+  color: white;
+  border-radius: 5%;
+  display: flex;
+  width: 25%;
+  margin: 0% 3%;
+  flex-wrap: wrap;
+  flex-direction: column;
+  float: left;
+  overflow: hidden;
+  box-shadow: 5px 10px 6px rgba(0, 0, 0, 0.3);
+  transition: width 0.3s ease,box-shadow 0.3s ease;
+  cursor: default;
+}
+
+.novosti:hover{
+  width: 26%;
+  box-shadow: 5px 10px 8px rgba(0, 0, 0, 0.6);
+}
+
+.novosti img{
+  width: 100%;
+  height: 22vh;
+}
+
+.novosti h5{
+  border-bottom: 1px black solid;
+  border-top: 1px black solid;
+  text-transform: uppercase;
+  padding: 10px 0px;
+  margin: 0px;
+  text-align: center;
+  color: black;
+  background-color: white;
+}
+
+.novosti p{
+  padding: 10px 20px;
+}
+
+/***********************
+      Proizvodi
+********************** */ 
+.pozadina{
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: auto;
+  width: 100%;
+  margin: 0px;
+  padding: 0px;
+  transition: background-image 0.7s ease;
+}
+
+
+
+.artikli{
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  margin: 5% 0%;
+  background-color: white;
+  display: inline-block;
+  justify-content: center;
+  width: 75%;
+  font-family: 'Montserrat', sans-serif;
+  box-shadow: 0px 0px 20px 16px rgba(0,0,0,0.6);
+}
+
+.scrollup{
+  width: 50px;
+  height: 50px;
+  background-color: rgba(255, 255, 255, 0.7);
+  transition: background-color 0.3s ease;
+  position: absolute;
+  margin: 1% 0%;
+  border-radius: 50%;
+  left: 50%;
+  cursor: pointer;
+}
+
+.scrollup:hover{
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+.scrollup::after{
+  content: '';
+  position: absolute;
+  top: 60%;
+  left: 50%;
+  border: 3px solid #333333;
+  height: 10px;
+  width: 10px;
+  transform: translate(-50%, -100%) rotate(45deg);
+  border-bottom: transparent;
+  border-right: transparent;
+
+}
+
+.scrollup:hover::after{
+  animation: scrollup 0.8s ease-in-out infinite;
+}
+
+.scrolldown{
+  width: 50px;
+  height: 50px;
+  background-color: rgba(255, 255, 255, 0.7);
+  transition: background-color 0.3s ease;
+  position: absolute;
+  margin: 1% 0%;
+  border-radius: 50%;
+  bottom: 0px;
+  left: 50%;
+  cursor: pointer;
+}
+
+.scrolldown:hover{
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+.scrolldown::after{
+  content: '';
+  position: absolute;
+  top: 60%;
+  left: 50%;
+  border: 3px solid #333333;
+  height: 10px;
+  width: 10px;
+  transform: translate(-50%, -100%) rotate(45deg);
+  border-top: transparent;
+  border-left: transparent;
+
+}
+
+.scrolldown:hover::after{
+  animation: scrolldown 0.8s ease-in-out infinite;
+}
+
+@keyframes scrolldown{
+  0%{
+    opacity: 0;
+    top: 30%;
+    transition: top 0.5s ease-in-out;
+  }
+  30%{
+    opacity: 1;
+  }
+  60%{
+    opacity: 1;
+  }
+  100%{
+    opacity: 0;
+    top:85%
+  }
+}
+
+@keyframes scrollup{
+  0%{
+    opacity: 0;
+    top: 85%;
+    transition: top 0.5s ease-in-out;
+  }
+  30%{
+    opacity: 1;
+  }
+  60%{
+    opacity: 1;
+  }
+  100%{
+    opacity: 0;
+    top:40%
+  }
+}
+
+
+/* Galerija */
+
+#br1{
+  background-image: url(zgrada.jpg);
+}
+
+#br2{
+  background-image: url(luxvila.jpg);
+}
+
+#br3{
+  background-image: url(bakery.jpg);
+}
+
+#br4{
+  background-image: url(tropic.jpg);
+}
+
+#br5{
+  background-image: url(stan.jpg);
+}
+
+#br6{
+  background-image: url(vikendica.jpeg);
+}
+
+#br7{
+  background-image: url(pprostor.jpeg);
+}
+
+#expandedImg1,#expandedImg2,#expandedImg3,#expandedImg4,#expandedImg5,#expandedImg6,#expandedImg7{
+  float: left;
+  margin: 10px 20px;
+  width: 90%;
+  height: 57vh;
+}
+
+.exp{
+  width: 60%;
+  float: left;
+  margin: 0px;
+}
+
+.column {
+float: left;
+width: 15%;
+padding: 10px;
+display: flex;
+transition: width 0.3s ease;
+}
+
+.column:hover{
+  width: 18%;
+}
+
+.column img {
+opacity: 0.8; 
+transition: opacity 0.3s ease;
+cursor: pointer; 
+height: 12vh;
+}
+
+.column img:hover {
+opacity: 1;
+}
+
+.row{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+/* Clear floats after the columns */
+.row:after {
+content: "";
+display: table;
+clear: both;
+}
+
+.artikli h1{
+  text-transform: uppercase;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  margin: 15px 0px;
+  text-align: center;
+  width: 100%;
+}
+
+.artikli h4{
+  font-weight: bold;
+  margin: 10px 0px;
+}
+
+.artikli h4 img{
+  height: 20px;
+}
+
+.artikli p{
+  font-size: 14px;
+  margin-top: 5px;
+}
+/*Opis artikla*/
+.opis{
+  border-bottom: #1E70AB 1px solid;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 35%;
+  float: left;
+  text-transform: uppercase;
+}
+
+#k{
+  width: 100%;
+  text-align: center;
+  font-size: 12px;
+  padding: 0px 2px;
+}
+#k img{
+  height: 14px;
+}
+
+.osobine{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 35%;
+  float: left;
+  text-transform: uppercase;
+}
+ .osobine h3{
+  text-align: center;
+  margin: 10px 0px;
+ }
+
+ .osobine table{
+  font-size: 14px;
+  width: 100%;
+ }
+
+ .osobine table td{
+  padding: 5px 0px;
+ }
+
+ /***********************************************************
+  Kontakt 
+************************************************************/
+#kontaktzaslon{
+  background-image: url(pozadina3.jpg);
+  flex-direction: column;
+}
+
+#kontakttop{
+  background-color: rgb(197, 197, 197);
+  background-image: none;
+  flex-direction: column;
+}
+
+.sadrzaj{
+  width: 100%;
+  margin: 3% 0%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.sadrzaj video{
+  width: 50%;
+  box-shadow: 0px 0px 20px 16px rgba(0,0,0,0.6);
+}
+
+#opis{
+  margin: 0% 0% 0% 0%;
+  padding: 2% 2%;
+  font-weight: bold;
+  background-color: rgba(255, 255, 255, 0.5);
+  box-shadow: 1px 15px 15px rgba(110, 135, 155, 0.6);
+}
+
+#opis h1{
+  font-size: 55px;
+  text-align: center;
+}
+
+#opis p{
+  font-size: 20px;
+  padding: 0px 100px;
+}
+
+#opis a{
+  text-decoration: none;
+  color: #1E70AB;
+}
+
+span{
+  color: #1E70AB;
+  text-shadow: 1px 5px 5px #b6daf3;
+}
+
+.agenti{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 100%;
+  margin: 5% 0% 4% 0%;
+}
+
+.agent{
+  background-color: rgb(255, 255, 255,0.5);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 15%;
+  border-radius: 10px;
+  padding: 10px 0px;
+  transition: height 0.3s ease;
+  box-shadow: 1px 15px 15px rgba(110, 135, 155, 0.6);
+}
+
+
+.agent p{
+  text-align: center;
+  margin: 0px;
+  font-size: 17px;
+  font-weight: bold;
+  color: black;
+}
+
+.agent img{
+  width: 50%;
+  margin: 10px 0px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.info{
+  height: 0vh;
+  opacity: 0%;
+  transition: height 0.5s ease, opacity 1s cubic-bezier(0, 0.75, 0, 1.30);
+}
+.info h3{
+  font-size: 14px;
+}
+.info h6{
+  margin: 0px;
+  font-size: 10px;
+}
+.info img{
+  height: 10px;
+}
+
+.agent:hover .info{
+  opacity: 100%;
+  height: 20vh;
+}
+
+.donji-nav{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.donji-nav a{
+  text-decoration: none;
+  margin: 0% 2%;
+  color: white;
+  font-size: 15px;
+  border-bottom: 1px white;
+}
+
+.donji-nav p{
+  background-color: rgb(255, 255, 255,0.25);
+  padding: 10% 10%;
+  border-radius: 10%;
+  width: 100px;
+  text-align: center;
+  border-bottom: 1px white;
+  transition: background-color 0.3s ease;
+}
+
+.donji-nav p:hover{
+  background-color: rgb(255, 255, 255,0.4);
+}
+.lokacija{
+  margin: 3% 0%;
+  border-radius: 10%;
+  overflow: hidden;
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(185, 185, 185, 0.5);
+  box-shadow: 1px 15px 15px rgba(110, 135, 155, 0.6);
+}
+
+.lokacija iframe{
+  width: 100%;
+}
+
+.lokacija img{
+  height: 30px;
+}
+
+.lokacija p{
+  color: white;
+  text-align: center;
+  font-size: 15px;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+#ikona{
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+
+/* stilovi za responzivnost */
+ @media (max-width: 768px) {
+
+  ul {
+    display: block;
+    text-align: center;
+  }
+  li {
+    display: block;
+    margin-bottom: 10px;
+  }
+
+}
+
+/* CSS pravila za desktop uređaje */
+@media(min-width: 1440px) and (max-width:1700px){
+
+  nav ul li{
+    margin: 0px 40px;
+  }
+
+  .fa{
+    padding: 10px;
+  }
+
+  #lijeva{
+    width: 15%;
+  }
+  form h2{
+    font-size: 22px;
+  }
+ h2{
+    font-size: 20px;
+  }
+  input{
+    margin: 0px 0px;
+    font-size: 15px;
+  }
+  
+  label{
+    font-size: 15px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+  
+  .ispis{
+    font-size: 14px;
+    text-align: center;
+  }
+  
+  #greska{
+    display: none;
+    justify-content: center;
+    font-size: 9px;
+  }
+  
+  #uspjelo{
+    display: none;
+    justify-content: center;
+    font-size: 10px;
+  }
+  #forma{
+    width: 40%;
+  }
+  #forma h2{
+    font-size: 18px;
+  }
+  aside p{
+    font-size: 15px;
+  }
+  .kol{
+    padding: 0px;
+  }
+  .kol img{
+    width: 80%;
+    height: 10vh;
+  }
+  #kategorije{
+    margin-top: 70px;
+  }
+  .novosti p{
+    font-size: 12px;
+  }
+  .novosti h5{
+    font-size: 12px;
+  }
+  .partner{
+    margin: 50px 0px;
+  }
+  
+  .artikli{
+    width: 85%;
+    margin: 10% 0%;
+  }
+  #expandedImg1,#expandedImg2,#expandedImg3,#expandedImg4,#expandedImg5,#expandedImg6,#expandedImg7{
+    float: left;
+    margin: 10px 20px;
+    width: 90%;
+    height: 50vh;
+  }
+  .column img{
+    height: 10vh;
+  }
+  .scrollup{
+    left: 50%;
+    height: 60px;
+    width: 60px;
+    margin: 2% 0%;
+  }
+  .scrolldown{
+    left: 50%;
+    height: 60px;
+    width: 60px;
+    margin: 4% 0%;
+    bottom: 0px;
+  }
+  .scrolldown::after{
+    left: 50%;
+    margin: 4% 0%;
+  }
+  .osobine table{
+    font-size: 12px;
+  }
+  .novosti img{
+    height: 20vh;
+  }
+  .opis{
+    font-size: 12px;
+  }
+  .artikli h4{
+    margin: 5px 0px;
+  }
+  #k{
+    font-size: 10px;
+  }
+  .osobine h3{
+    font-size: 12px;
+  }
+  .osobine table tr td{
+    font-size: 10px;
+  }
+  .osobine table tr td img{
+    height: 10px;
+  }
+  .agent:hover .info {
+    display: flex;
+    flex-direction: column;
+    opacity: 100%;
+    height: 40vh;
+}
+}
+
+
+@media (min-width: 1200px) and (max-width: 1439px) {
+  nav ul li{
+    margin: 0px 20px;
+  }
+
+  .fa{
+    padding: 5px;
+  }
+
+  #lijeva{
+    width: 20%;
+  }
+  form h2{
+    font-size: 16px;
+  }
+  input{
+    margin: 5px 0px;
+    font-size: 15px;
+  }
+  
+  label{
+    font-size: 15px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+  .poruka{
+    height: 100px;
+  }
+  
+  .ispis{
+    font-size: 14px;
+    text-align: center;
+  }
+  
+  #greska{
+    display: none;
+    justify-content: center;
+    font-size: 9px;
+  }
+  
+  #uspjelo{
+    display: none;
+    justify-content: center;
+    font-size: 10px;
+  }
+
+  .button{
+    font-size: 14px;
+  }
+  aside h2{
+    font-size: 16px;
+  }
+  #forma{
+    width: 50%;
+  }
+  aside p{
+    font-size: 12px;
+  }
+  .kol{
+    padding: 0px;
+    float: none;
+  }
+  .kol img{
+    width: 90%;
+    height: 12vh;
+  }
+  #kategorije{
+    margin: 0px;
+  }
+  .red {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+}
+.novosti p{
+  padding: 0px 10px;
+  font-size: 9px;
+}
+
+.novosti img{
+  height: 20vh;
+}
+.novosti h5{
+  font-size: 10px;
+}
+.partner{
+  margin: 45px 0px;
+}
+.artikli{
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  align-items: normal;
+  justify-content: normal;
+  margin: 7% 0%;
+  width: 75%;
+}
+.artikli h1{
+  text-align: center;
+  font-size: 18px;
+  margin: 5px 0px;
+  width: 100%;
+}
+.artikli h4{
+  margin: 0px;
+  font-size: 12px;
+}
+.artikli p{
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+.opis{
+  border-bottom: none;
+}
+
+#k{
+  margin-top: 10px;
+  font-size: 8px;
+}
+.osobine{
+  font-size: 10px;
+}
+.osobine table td{
+  font-size: 10px;
+}
+.osobine table td img{
+  height: 8px;
+}
+.osobine h3{
+  margin: 10px 0px 0px 0px;
+}
+
+#expandedImg1,#expandedImg2,#expandedImg3,#expandedImg4,#expandedImg5,#expandedImg6,#expandedImg7{
+  margin: 5px 20px;
+  width: 90%;
+  height: 40vh;
+}
+.exp{
+  float: left;
+  width: 60%;
+  display: flex;
+  justify-content: center;
+}
+
+.exp img{
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.opis{
+  float: left;
+  width: 40%;
+}
+
+.opis p{
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+.opis h4{
+  font-size: 12px;
+}
+
+.osobine{
+  width: 100%;
+}
+tbody{
+  display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+.column{
+  padding: 6px;
+}
+.column img{
+  height: 12vh;
+}
+
+.column:hover{
+  width: 18%;
+}
+
+.scrolldown{
+  left: 50%;
+  margin: 1% 0%;
+}
+.scrolldown::after{
+  left: 50%;
+}
+.scrollup{
+  margin: 2% 0%;
+}
+#opis h1{
+  font-size: 35px;
+}
+#opis p{
+  font-size: 14px;
+}
+.agent:hover .info {
+    opacity: 100%;
+    height: 30vh;
+}
+}
+
+@media (min-width: 1024px) and (max-width: 1199px) {
+
+  nav ul li{
+    margin: 0px 20px;
+  }
+
+  .fa{
+    padding: 5px;
+  }
+
+  #lijeva{
+    width: 20%;
+  }
+  form h2{
+    font-size: 16px;
+  }
+  input{
+    margin: 0px 0px;
+    font-size: 15px;
+  }
+  
+  label{
+    font-size: 15px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+  }
+  
+  .ispis{
+    font-size: 14px;
+    text-align: center;
+  }
+  
+  #greska{
+    display: none;
+    justify-content: center;
+    font-size: 9px;
+  }
+  
+  #uspjelo{
+    display: none;
+    justify-content: center;
+    font-size: 10px;
+  }
+  .button{
+    font-size: 14px;
+  }
+  aside h2{
+    font-size: 16px;
+  }
+  #forma{
+    width: 50%;
+  }
+  aside p{
+    font-size: 12px;
+  }
+  .kol{
+    padding: 0px;
+    float: none;
+  }
+  .kol img{
+    width: 90%;
+    height: 10vh;
+  }
+  #kategorije{
+    margin-top: 0px;
+  }
+  .red {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+}
+.novosti p{
+  padding: 0px 10px;
+  font-size: 9px;
+}
+
+.novosti img{
+  height: 15vh;
+}
+.novosti h5{
+  font-size: 10px;
+}
+.partner{
+  margin: 45px 0px;
+}
+.artikli{
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  margin: 10% 0%;
+  width: 85%;
+}
+.artikli h1{
+  text-align: center;
+  font-size: 18px;
+  margin: 5px 0px;
+}
+.artikli h4{
+  margin: 0px;
+  font-size: 12px;
+}
+.artikli p{
+  font-size: 10px;
+  margin: 5px;
+}
+
+.opis{
+  border-bottom: none;
+}
+
+#k{
+  font-size: 8px;
+  padding: 5px 0px;
+}
+.osobine{
+  font-size: 13px;
+}
+.osobine table td{
+  font-size: 13px;
+}
+.osobine table td img{
+  height: 10px;
+}
+.osobine h3{
+  margin: 10px 0px 0px 0px;
+}
+
+#expandedImg1,#expandedImg2,#expandedImg3,#expandedImg4,#expandedImg5,#expandedImg6,#expandedImg7{
+  margin: 5px 20px;
+  width: 100%;
+  height: auto;
+}
+
+.exp{
+  float: left;
+  width: 50%;
+}
+
+.opis{
+  float: left;
+  width: 50%;
+}
+
+.osobine{
+  width: 100%;
+}
+tbody{
+  display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+
+.row{
+  margin-bottom: 5px;
+}
+
+.column{
+  padding: 6px;
+}
+.column img{
+  height: auto;
+}
+.scrolldown{
+  left: 50%;
+  margin: 1% 0%;
+}
+.scrolldown::after{
+  left: 50%;
+}
+.scrollup{
+  margin: 2% 0%;
+}
+#opis h1{
+  font-size: 35px;
+}
+#opis p{
+  font-size: 14px;
+}
+.agent:hover .info {
+  opacity: 100%;
+  height: 25vh;
+}
+
+.agent{
+  width: 20%;
+}
+
+.agent p{
+  font-size: 15px;
+}
+.info{
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.info h3{
+  font-size: 12px;
+}
+
+.info h6{
+  font-size: 10px;
+}
+
+.lokacija{
+  width: 70%;
+}
+.agent:hover .info {
+  opacity: 100%;
+  height: 30vh;
+}
+}
+
+@media (min-width: 768px) and (max-width: 1023px){
+  .zaslon{
+    background-image: url(pozadina2.jpg);
+  }
+  nav{
+    padding-bottom: 0;
+  }
+  nav ul li{
+    margin: 0px -20px;
+  }
+  .topcontainer{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+  }
+  .csekcija{
+    width: 50%;
+    margin-top: 20px;
+  }
+  #lijeva{
+    width: 25%;
+    margin: 20px 10px;
+  }
+  #lijeva h2{
+    font-size: 15px;
+  }
+  #desna{
+    width: 25%;
+    margin: 20px 10px;
+  }
+  #desna h2{
+    font-size: 15px;
+  }
+  #desna p{
+    font-size: 12px;
+  }
+  .circle{
+    margin: 25px 0px;
+  }
+  #forma{
+    width: 90%;
+  }
+  form h2{
+    font-size: 17px;
+  }
+  input{
+    margin: 0px 0px;
+    font-size: 15px;
+  }
+  
+  label{
+    font-size: 13px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+  }
+  
+  .ispis{
+    font-size: 14px;
+    text-align: center;
+  }
+  
+  #greska{
+    display: none;
+    justify-content: center;
+    font-size: 9px;
+  }
+  
+  #uspjelo{
+    display: none;
+    justify-content: center;
+    font-size: 10px;
+  }
+  .button{
+    font-size: 12px;
+  }
+  aside h2{
+    font-size: 17px;
+  }
+  .kol{
+    float: left;
+    margin-left: 8px;
+    width: auto;
+    padding: 0px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: center;
+  }
+  .kol img{
+    height: 10vh;
+    width: 90%;
+  }
+  .red{
+    display: flex;
+  }
+  .kol p{
+    font-size: 8px;
+    text-align: center;
+  }
+  #message{
+    height: 80px;
+  }
+  .novosti img{
+    height: 14vh;
+  }
+  .novosti h5{
+    font-size: 9px;
+  }
+  .novosti{
+    width: 26%;
+    border-radius: 3%;
+  }
+  .novosti p{
+    padding: 5px 15px;
+    font-size: 8px;
+  }
+  .partner{
+    margin: 50px 0px;
+  }
+  .circle{
+    margin: 25px 0px;
+  }
+  .fa{
+    margin: 10px 5px;
+    padding: 5px;
+  }
+  .pozadina{
+    flex-direction: column;
+    align-items: center;
+  }
+  .artikli{
+    display: flex;
+    width: 85%;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    margin-top: 5%;
+    margin-bottom: 10%;
+  }
+  .artikli h1{
+    font-size: 16px;
+    margin: 5px;
+    width: 100%;
+  }
+  .artikli h4{
+    margin: 0px;
+    font-size: 10px;
+  }
+  .artikli p{
+    font-size: 10px;
+  }
+  #expandedImg1,#expandedImg2,#expandedImg3,#expandedImg4,#expandedImg5,#expandedImg6,#expandedImg7{
+    float: none;
+    margin: 10px 20px;
+    width: 100%;
+    height: auto;
+  }
+  .exp{
+    float: left;
+    width: 50%;
+  }
+  .row{
+    margin-bottom: 5px;
+  }
+  hr{
+    display: none;
+  }
+  .opis{
+    float: left;
+    width: 50%;
+    border-bottom: none;
+  }
+
+.artikli h4 img{
+  height: 15px;
+}
+
+  #k{
+    font-size: 6px;
+    padding: 8px;
+  }
+
+  #k img{
+    height: 10px;
+  }
+  
+  .osobine{
+    width: 100%;
+  }
+  .osobine table td{
+    font-size: 10px;
+  }
+  .osobine table td img{
+    height: 10px;
+  }
+  .osobine h3{
+    font-size: 14px ;
+    margin: 0px;
+  }
+  tbody{
+    display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+  }
+  .column{
+    padding: 6px;
+  }
+  .column img{
+    height: auto;
+  }
+  .scrolldown{
+    display: none;
+  }
+  .scrolldown::after{
+    display: none;
+  }
+  .scrollup{
+    display: none;
+  }
+  .scrollup::after{
+    display: none;
+  }
+  #opis h1{
+    font-size: 30px;
+  }
+  #opis p{
+    padding: 0px 50px;
+    text-align: justify;
+    font-size: 12px;
+  }
+  #video video{
+    width: 60%;
+    margin: 5% 0%;
+    box-shadow: 0px 0px 20px 16px rgba(0,0,0,0.3);
+  }
+
+  .agent{
+    width: 20%;
+  }
+
+  .agent p{
+    font-size: 12px;
+  }
+
+  .agent:hover .info {
+    opacity: 100%;
+    min-height: fit-content;
+  }
+  
+  .info{
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    flex-direction: column;
+  }
+
+  .info h3{
+    font-size: 10px;
+    font-weight: bold;
+  }
+
+  .info h6{
+    font-size: 8px;
+  }
+
+  .lokacija{
+    width: 80%;
+  }
+  .lokacija p{
+    font-size: 14px;
+  }
+  
+  .lokacija img{
+    height: 25px;
+  }
+  .agent:hover .info {
+    display: flex;
+    flex-direction: column;
+    opacity: 100%;
+    height: 30vh;
+}
+}
+
+@media (min-width:425px) and (max-width: 767px){
+hr{
+  display: none;
+}
+
+  .zaslon{
+    background-image: url(pozadina2.jpg);
+  }
+  nav{
+    padding-bottom: 0;
+  }
+  nav img{
+    height: 20px;
+  }
+  nav ul li{
+    margin: 0px 20px;
+  }
+  nav ul li a{
+    padding: 10px 0px;
+  }
+  nav ul li p{
+    font-size: 14px;
+  }
+  #social{
+    display: none;
+  }
+  .social2{
+    display: flex;
+  }
+  .fa{
+    padding: 5px;
+    margin: 5px 10px;
+  }
+  .topcontainer{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-content: center;
+  }
+  .csekcija{
+    width: 50%;
+    margin-top: 20px;
+  }
+  #lijeva{
+    width: 25%;
+    margin: 20px 10px;
+  }
+  #lijeva p{
+    font-size: 8px;
+    text-align: center;
+  }
+  #lijeva h2{
+    font-size: 10px;
+  }
+
+  .circle-container{
+    margin: 100px 0px;
+  }
+  #desna{
+    width: 25%;
+    margin: 20px 10px;
+  }
+  #desna h2{
+    font-size: 10px;
+  }
+  #desna p{
+    font-size: 8px;
+  }
+  #desna iframe{
+    width: 90%;
+    height: 10vh;
+  }
+  #forma{
+    width: 90%;
+  }
+  form h2{
+    font-size: 10px;
+  }
+  input{
+    margin: 0px 0px;
+    font-size: 8px;
+  }
+  label{
+    font-size: 8px;
+    margin: 5px 0px;
+  }
+  .poruka{
+    height: 50px;
+  }
+  .button{
+    font-size: 10px;
+    padding: 5px 0px;
+  }
+  .kol img{
+    height: 6vh;
+    width: 90%;
+  }
+  .red{
+    display: flex;
+  }
+  .kol{
+    float: none;
+  }
+  .kol p{
+    font-size: 8px;
+    text-align: center;
+  }
+  aside h2{
+    font-size: 12px;
+  }
+  .novosti{
+    border-radius: 2%;
+  }
+  .novosti img{
+    height: 7vh;
+  }
+  .novosti p{
+    padding: 3px 3px;
+    font-size: 5px;
+  }
+  .novosti h5{
+    font-size: 5px;
+  }
+  .partner{
+    margin: 50px 0px;
+  }
+  .circle{
+    margin: 10px 0px;
+  }
+  footer p{
+    font-size: 8px;
+  }
+  .container{
+    margin: 10% 0%;
+  }
+  .pozadina{
+    flex-direction: column;
+    align-items: center;
+  }
+  .artikli{
+    display: flex;
+    width: 80%;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    margin: 8% 0%;
+  }
+  .artikli h1{
+    width: 100%;
+    font-size: 16px;
+  }
+  .artikli p{
+    font-size: 10px;
+    margin: 0px;
+  }
+  .artikli h4{
+    font-size: 10px;
+  }
+  #expandedImg1,#expandedImg2,#expandedImg3,#expandedImg4,#expandedImg5,#expandedImg6,#expandedImg7{
+    float: none;
+    margin: 10px 20px;
+    width: 95%;
+    height: auto;
+  }
+
+.exp{
+  width: 90%;
+  display: flex;
+  justify-content: center;
+}
+
+  .opis{
+    width: 100%;
+    border-bottom: none;
+  }
+  #k{
+    font-size: 6px;
+  }
+  .osobine{
+    width: 100%;
+  }
+  .osobine h3{
+    margin: 5px 0px;
+    font-size: 14px;
+  }
+  .osobine table td{
+    font-size: 10px;
+  }
+  .osobine table td img{
+    height: 10px;
+  }
+  tbody{
+    display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+  }
+  .column{
+    padding: 3px;
+  }
+  .column img{
+    height: auto;
+  }
+  .scrolldown{
+    display: none;
+  }
+  .scrolldown::after{
+    display: none;
+  }
+  .scrollup{
+    display: none;
+  }
+  .scrollup::after{
+    display: none;
+  }
+  #opis h1{
+    font-size: 20px;
+  }
+  #opis p{
+    font-size: 8px;
+    padding: 0px 40px;
+    text-align: justify;
+  }
+  .sadrzaj video {
+    width: 70%;
+    box-shadow: 0px 0px 20px 10px rgba(0,0,0,0.6);
+    margin: 5% 0%;
+}
+  .agent{
+    width: 23%;
+  }
+  .agent img{
+    width: 60%;
+  }
+  .agent p{
+    font-size: 8px;
+  }
+
+  .info h3{
+    font-size: 7px;
+  }
+
+  .info h6{
+    font-size: 6px;
+  }
+
+  .agent:hover .info {
+    opacity: 100%;
+    height: 20vh;
+}
+.lokacija{
+  width: 80%;
+}
+
+}
+
+@media (min-width:375px) and (max-width: 424px){
+
+  hr{
+    display: none;
+  }
+
+  .zaslon{
+    background-image: url(pozadina2.jpg);
+  }
+  nav{
+    padding-bottom: 0;
+  }
+  nav img{
+    height: 20px;
+  }
+  nav ul li{
+    margin: 0px 15px;
+  }
+  nav ul li a{
+    padding: 10px 0px;
+  }
+  nav ul li p{
+    font-size: 14px;
+  }
+  #social{
+    display: none;
+  }
+  .social2{
+    display: flex;
+  }
+  .fa{
+    padding: 5px;
+    margin: 5px 5px;
+  }
+  .topcontainer{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-content: center;
+  }
+  .csekcija{
+    width: 50%;
+    margin-top: 20px;
+  }
+  #lijeva{
+    width: 25%;
+    margin: 20px 10px;
+  }
+  #lijeva p{
+    font-size: 8px;
+    text-align: center;
+  }
+  #lijeva h2{
+    font-size: 8px;
+  }
+  #desna{
+    width: 25%;
+    margin: 20px 10px;
+  }
+  #desna h2{
+    font-size: 8px;
+  }
+  #desna p{
+    font-size: 8px;
+  }
+  #desna iframe{
+    width: 90%;
+    height: 10vh;
+  }
+  #forma{
+    width: 90%;
+  }
+  form h2{
+    font-size: 9px;
+  }
+  input{
+    margin: -10px 0px;
+    font-size: 8px;
+  }
+  label{
+    font-size: 8px;
+  }
+  #message{
+    height: 50px;
+  }
+  .button{
+    font-size: 10px;
+    padding: 5px 0px;
+  }
+  .kol img{
+    height: 6vh;
+    width: 90%;
+  }
+  .red{
+    display: flex;
+  }
+  .kol{
+    float: none;
+    padding: 5px;
+  }
+  .kol p{
+    font-size: 7px;
+    text-align: center;
+  }
+  aside h2{
+    font-size: 10px;
+  }
+  .novosti{
+    border-radius: 2%;
+  }
+  .novosti img{
+    height: 7vh;
+  }
+  .novosti p{
+    padding: 3px 3px;
+    font-size: 5px;
+  }
+  .novosti h5{
+    font-size: 5px;
+  }
+  .partner{
+    margin: 50px 0px;
+  }
+  .circle{
+    margin: 10px 0px;
+  }
+
+  .circle-container{
+    margin: 100px 0px;
+  }
+  footer p{
+    font-size: 8px;
+  }
+  .container{
+    margin: 10% 0%;
+  }
+  .pozadina{
+    flex-direction: column;
+    align-items: center;
+  }
+  .artikli{
+    display: flex;
+    width: 85%;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20%;
+    margin-bottom: 30%;
+  }
+  .artikli h1{
+    font-size: 16px;
+  }
+  .artikli h4{
+    margin: 5px 0px;
+    font-size: 12px;
+  }
+  .artikli p{
+    margin: 2px;
+    font-size: 10px;
+  }
+  #expandedImg1,#expandedImg2,#expandedImg3,#expandedImg4,#expandedImg5,#expandedImg6,#expandedImg7{
+    float: none;
+    margin: 10px 20px;
+    width: 90%;
+    height: 20vh;
+  }
+
+  .exp{
+    width: 100%;
+    float: none;
+  }
+  .opis{
+    padding: 10px 0px;
+    width: 100%;
+    border-bottom: none;
+  }
+  #k{
+    font-size: 7px;
+  }
+  #k img{
+    height: 10px;
+  }
+  .osobine{
+    width: 100%;
+  }
+  .osobine h3{
+    margin: 5px 0px;
+    font-size: 14px;
+  }
+  .osobine table td{
+    font-size: 10px;
+  }
+  .osobine table td img{
+    height: 10px;
+  }
+  tbody{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+  }
+  .osobine table td{
+    font-size: 9px;
+  }
+  .column{
+    padding: 3px;
+  }
+  .column img{
+    height: 5vh;
+  }
+  .scrolldown{
+    display: none;
+  }
+  .scrolldown::after{
+    display: none;
+  }
+  .scrollup{
+    display: none;
+  }
+  .scrollup::after{
+    display: none;
+  }
+  #opis h1{
+    font-size: 20px;
+  }
+  #opis p{
+    font-size: 8px;
+    text-align: justify;
+    padding: 0px 30px;
+  }
+  .sadrzaj video {
+    width: 70%;
+    box-shadow: 0px 0px 20px 10px rgba(0,0,0,0.6);
+    margin: 5% 0%;
+}
+  .agent{
+    width: 23%;
+  }
+  .agent img{
+    width: 60%;
+  }
+  .agent p{
+    font-size: 8px;
+  }
+
+  .info h3{
+    font-size: 7px;
+  }
+
+  .info h6{
+    font-size: 5.5px;
+  }
+
+  .agent:hover .info {
+    opacity: 100%;
+    height: 20vh;
+}
+.lokacija{
+  width: 80%;
+}
+
+.lokacija p{
+  font-size: 10px;
+}
+
+.lokacija img{
+  height: 25px;
+}
+}
+
+@media (min-width:320px) and (max-width: 374px){
+
+  hr{
+    display: none;
+  }
+
+  .zaslon{
+    background-image: url(pozadina2.jpg);
+  }
+  nav{
+    padding-bottom: 0;
+  }
+  nav img{
+    height: 15px;
+  }
+  nav p{
+    margin: 0px;
+    font-size: 10px;
+  }
+  nav ul li{
+    margin: 0px 10px;
+  }
+  nav ul li a{
+    padding: 10px 0px;
+  }
+  nav ul li p{
+    font-size: 12px;
+  }
+  #social{
+    display: none;
+  }
+  .social2{
+    display: flex;
+    width: auto;
+  }
+  .fa{
+    padding: 5px;
+    margin: 5px 5px;
+  }
+  .topcontainer{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-content: center;
+  }
+  .csekcija{
+    width: 50%;
+    margin-top: 10px;
+  }
+  #kupon{
+    width: 80%;
+  }
+  #lijeva{
+    width: 20%;
+    margin: 10px 5px;
+  }
+  #lijeva p{
+    font-size: 8px;
+    text-align: center;
+  }
+  #lijeva h2{
+    font-size: 7px;
+  }
+
+
+  #desna{
+    width: 20%;
+    margin: 10px 5px;
+  }
+  #desna h2{
+    font-size: 7px;
+  }
+  #desna p{
+    font-size: 8px;
+  }
+  #desna iframe{
+    width: 90%;
+    height: 10vh;
+  }
+  #forma{
+    width: 90%;
+  }
+  form h2{
+    font-size: 7px;
+  }
+  input{
+    margin: -5px 0px;
+    font-size: 8px;
+  }
+  label{
+    font-size: 8px;
+    margin-bottom: 10px;
+  }
+  .poruka{
+    height: 40px;
+  }
+  .button{
+    font-size: 10px;
+    padding: 5px 0px;
+  }
+  #kategorije{
+    width: 80%;
+  }
+  .kol img{
+    height: 5vh;
+    width: 90%;
+  }
+  .red{
+    display: flex;
+    flex-direction: column;
+  }
+  .kol{
+    float: none;
+  }
+  .kol p{
+    font-size: 7px;
+    margin: 0px;
+    text-align: center;
+  }
+  aside h2{
+    font-size: 8px;
+  }
+  .novosti{
+    border-radius: 2%;
+  }
+  .novosti img{
+    height: 5vh;
+  }
+  .novosti p{
+    padding: 0px 3px;
+    font-size: 4px;
+  }
+  .novosti h5{
+    font-size: 5px;
+  }
+  .partner{
+    margin: 50px 0px;
+  }
+.circle-container{
+  margin: 100px 0px;
+}
+
+  .circle{
+    margin: 10px 0px;
+  }
+  footer p{
+    font-size: 8px;
+  }
+  .container{
+    margin: 10% 0%;
+  }
+  .pozadina{
+    flex-direction: column;
+    align-items: center;
+  }
+  .artikli{
+    display: flex;
+    width: 93%;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10%;
+    margin-bottom: 30%;
+  }
+  .artikli h1{
+    font-size: 16px;
+    width: 100%;
+  }
+  .artikli h4{
+    margin: 5px 0px;
+    font-size: 10px;
+  }
+  .artikli p{
+    margin: 2px;
+    font-size: 9px;
+  }
+  #expandedImg1,#expandedImg2,#expandedImg3,#expandedImg4,#expandedImg5,#expandedImg6,#expandedImg7{
+    float: none;
+    margin: 10px 20px;
+    width: 95%;
+    height: 30vh;
+  }
+  .exp{
+    width: 90%;
+    display: flex;
+    justify-content: center;
+  }
+  .opis{
+    width: 100%;
+    border-bottom: none;
+  }
+  #k{
+    font-size: 7px;
+  }
+  #k img{
+    height: 10px;
+  }
+  .osobine{
+    width: 100%;
+  }
+  .osobine h3{
+    margin: 5px 0px;
+    font-size: 14px;
+  }
+  .osobine table td{
+    font-size: 10px;
+  }
+  .osobine table td img{
+    height: 10px;
+  }
+  tbody{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+  }
+  .osobine table td{
+    font-size: 9px;
+  }
+  .column{
+    padding: 3px;
+  }
+  .column img{
+    height: 6vh;
+  }
+  .scrolldown{
+    display: none;
+  }
+  .scrolldown::after{
+    display: none;
+  }
+  .scrollup{
+    display: none;
+  }
+  .scrollup::after{
+    display: none;
+  }
+  #opis h1{
+    font-size: 20px;
+  }
+  #opis p{
+    font-size: 8px;
+    text-align: justify;
+    padding: 0px 30px;
+  }
+  .sadrzaj video {
+    width: 70%;
+    box-shadow: 0px 0px 20px 10px rgba(0,0,0,0.6);
+    margin: 5% 0%;
+}
+  .agent{
+    width: 23%;
+  }
+  .agent img{
+    width: 60%;
+  }
+  .agent p{
+    font-size: 7px;
+  }
+
+  .info h3{
+    font-size: 7px;
+  }
+
+  .info h6{
+    font-size: 4.5px;
+  }
+
+  .agent:hover .info {
+    opacity: 100%;
+    height: 20vh;
+}
+.lokacija{
+  width: 80%;
+}
+
+.lokacija p{
+  font-size: 10px;
+}
+
+.lokacija img{
+  height: 25px;
+}
+}
